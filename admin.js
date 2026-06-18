@@ -13,8 +13,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const loginError = document.getElementById('loginError');
 
     // Hashed Password Check (SHA-256)
-    // The new password is: aquariusrules
-    const ADMIN_PASSWORD_HASH = "17c863ec3773d16393baf24787aaf1719fb8b897878559fca8f60c5dd6a6233b";
+    // The new password is: handstotheoar2026admin
+    const ADMIN_PASSWORD_HASH = "ba281ad62ba4637ed7e7d5f4824cb56390a235b9092331f3f2949177dc8db036";
 
     async function hashPassword(password) {
         const encoder = new TextEncoder();
