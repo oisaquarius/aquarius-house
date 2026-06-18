@@ -1,5 +1,5 @@
 // Firebase v8 Compat — works with script tag CDN (no npm/bundler needed)
-// Project: leo-house-website (firebase.google.com)
+// Project: aquarius-website (firebase.google.com)
 // Realtime Database rules must be set to allow read/write:
 //   { "rules": { ".read": true, ".write": true } }
 

@@ -20,7 +20,7 @@ var AQUARIUS_DATA = {
     ],
     "council": [
         {
-            "name": "Ryan Abraham",
+            "name": "Aditya Sharma",
             "position": "President",
             "grade": "12A",
             "img": "images/profile_male.png"
@@ -73,7 +73,7 @@ var AQUARIUS_DATA = {
         {
             "className": "12A",
             "students": [
-                { "name": "Ryan Abraham", "role": "aquarius_council" },
+                { "name": "Aditya Sharma", "role": "aquarius_council" },
                 { "name": "James Philip", "role": "class_rep" }
             ]
         },
